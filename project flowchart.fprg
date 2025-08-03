@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="project draft 1"/>
+        <attribute name="authors" value="mthom"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-03 05:21:33 PM"/>
+        <attribute name="created" value="bXRob207U09NRVVTRUxFU1NQQzsyMDI1LTA4LTAzOzEyOjA4OjEwIFBNOzI4Mjg="/>
+        <attribute name="edited" value="bXRob207U09NRVVTRUxFU1NQQzsyMDI1LTA4LTAzOzA1OjIxOjMzIFBNOzI7MjkzOQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="height" type="Integer" array="False" size=""/>
+            <declare name="width" type="Integer" array="False" size=""/>
+            <assign variable="width" expression="90"/>
+            <assign variable="height" expression="7"/>
+            <declare name="x" type="Integer" array="True" size="294"/>
+            <declare name="y" type="Integer" array="True" size="294"/>
+            <declare name="symbol" type="String" array="True" size="294"/>
+            <declare name="grid" type="String" array="True" size="width * height"/>
+            <declare name="i, index" type="Integer" array="False" size=""/>
+            <for variable="i" start="0" end="629" direction="inc" step="1">
+                <assign variable="grid[i]" expression="&quot; &quot;"/>
+            </for>
+            <assign variable="x[0]" expression="87"/>
+            <assign variable="y[0]" expression="3"/>
+            <assign variable="symbol[0]" expression="&quot;&#9608;&quot;"/>
+            <assign variable="x[1]" expression="23"/>
+            <assign variable="y[1]" expression="2"/>
+            <assign variable="symbol[1]" expression="&quot;&#9617;&quot;"/>
+            <for variable="i" start="0" end="499" direction="inc" step="1">
+                <assign variable="index" expression="y[1] * 90 + x[1]"/>
+                <assign variable="grid[index]" expression="symbol[1]"/>
+            </for>
+            <declare name="column" type="Integer" array="False" size=""/>
+            <declare name="row" type="Integer" array="False" size=""/>
+            <for variable="row" start="0" end="6" direction="inc" step="1">
+                <for variable="column" start="0" end="89" direction="inc" step="1">
+                    <assign variable="index" expression="row * 90 + column"/>
+                    <output expression="grid[index]" newline="False"/>
+                </for>
+                <output expression="&quot; &quot;" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
